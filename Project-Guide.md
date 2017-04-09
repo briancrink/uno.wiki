@@ -1,4 +1,4 @@
-Team Members !
+Team Members,
 
 I have provided a wiki to a source information for our project
 
